@@ -1,9 +1,10 @@
-# Case Study: A Digital Menu and Ordering App for a Nigerian Restaurant
+# Case Study: Mama J Buka, a Digital Menu and Ordering App
 
-**Role:** Developer (design, build, deployment, maintenance)
-**Client:** Mama J Afrocontinental
+**Role:** Developer (build, deployment, maintenance)
+**Client:** Mama J Buka, a restaurant in Asaba, Delta State, Nigeria
+**Live site:** [www.mamajbuka.com.ng](https://www.mamajbuka.com.ng)
 **Stack:** React, Vite, Firebase (Firestore and Auth), Paystack, Cloudinary, Vercel
-**Status:** Live in production, serving real customers
+**Status:** Live in production with real customers
 **Source:** Private repository, because it is client work
 
 ## Overview
