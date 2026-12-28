@@ -88,4 +88,4 @@ React, Vite, Firebase Firestore, Firebase Authentication, Paystack, Cloudinary, 
 
 ---
 
-*I'm Joy Agbo, a backend developer (Node.js, MongoDB, MySQL) building full-stack projects. [github.com/joyagbo](https://github.com/joyagbo)*
+*I'm Joy Agbo, a backend developer (Node.js, MongoDB, MySQL) building full-stack projects.*
