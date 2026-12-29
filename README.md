@@ -38,6 +38,27 @@ The restaurant took orders through phone calls and WhatsApp chats. That meant:
 
 **Owner flow:** log in to the admin panel and edit dishes, categories, photos, opening hours and delivery zones. Changes go live immediately through Firestore.
 
+<table align="center">
+  <tr>
+    <td align="center"><img src="images/menu.png" alt="Menu with categories, search and dishes" width="200" /><br/><sub>1. Browse the menu</sub></td>
+    <td align="center"><img src="images/order-type.png" alt="Choosing pickup or delivery" width="200" /><br/><sub>2. Choose pickup or delivery</sub></td>
+    <td align="center"><img src="images/cart.png" alt="Order summary with totals and checkout form" width="200" /><br/><sub>3. Review the order and checkout</sub></td>
+    <td align="center"><img src="images/success.png" alt="Payment successful screen with the WhatsApp button" width="200" /><br/><sub>4. Send the order on WhatsApp</sub></td>
+  </tr>
+</table>
+ 
+**What the restaurant receives** on WhatsApp, with the payment reference included (customer details are made up for this screenshot):
+ 
+<p align="center">
+  <img src="images/whatsapp-order.png" alt="Prefilled WhatsApp order message with items, fees, total paid and payment reference" width="320" />
+</p>
+ 
+**The owner's admin panel** lets her manage categories and menu items without a developer:
+ 
+<p align="center">
+  <img src="images/admin.png" alt="Admin panel with categories and menu items" width="240" />
+</p>
+
 ## Technical decisions
 
 **Payments go to the client's account.** The app uses only Paystack's public key in the browser. Payment details and secret keys never touch my code, and the money lands directly in the client's own Paystack account.
