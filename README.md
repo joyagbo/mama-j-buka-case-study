@@ -42,7 +42,7 @@ The restaurant took orders through phone calls and WhatsApp chats. That meant:
 
 **Payments go to the client's account.** The app uses only Paystack's public key in the browser. Payment details and secret keys never touch my code, and the money lands directly in the client's own Paystack account.
  
-**WhatsApp as the order handoff.** The restaurant starts cooking after receiving the WhatsApp message, so the app ends there. The trade-off is that the app can't know whether the customer actually pressed send. The payment reference in the message lets the restaurant match it to the Paystack payment, and saving paid orders to Firestore is the next planned improvement (see below).
+**WhatsApp as the order handoff.** The restaurant starts cooking after receiving the WhatsApp message, so the app ends there. The trade-off is that the app can't know whether the customer actually pressed send. To cover that gap, the order details (customer name, phone, items with swallow choices, order type, address and note) are attached to each Paystack payment as custom fields. Even if the WhatsApp message never arrives, the restaurant can open the payment in Paystack and see what was ordered and where it goes. The payment reference in the WhatsApp message also lets staff match the two.
  
 **A short checkout form.** The form asks only for name, phone and, for delivery, an address. I decided not to ask for an email address, because every extra field makes it more likely that a customer abandons the order.
  
@@ -79,10 +79,9 @@ I'm also adding protective changes that customers shouldn't notice in normal use
 
 ## What's next
 
-1. **Save every paid order to Firestore,** so an order isn't lost when a customer pays but doesn't send the WhatsApp message. This also makes an orders-per-day view possible.
-2. **Separate preview environments:** a separate Firebase project and the Paystack test key for previews.
-3. **Admin panel hardening:** error handling and validation on saves, and splitting it into smaller components.
-4. **Smaller improvements:** keeping the cart across reloads, a closed-hours notice, larger small text, and loading admin code only for the owner to reduce the bundle size customers download.
+1. **Separate preview environments:** a separate Firebase project and the Paystack test key for previews.
+2. **Admin panel hardening:** error handling and validation on saves, and splitting it into smaller components.
+3. **Smaller improvements:** keeping the cart across reloads, a closed-hours notice, larger small text, and loading admin code only for the owner to reduce the bundle size customers download.
 ## Tech summary
 
 React, Vite, Firebase Firestore, Firebase Authentication, Paystack, Cloudinary, Vercel, Git and GitHub.
