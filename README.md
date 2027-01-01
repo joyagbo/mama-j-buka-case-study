@@ -85,12 +85,6 @@ The restaurant took orders through phone calls and WhatsApp chats. That meant:
  
 `App.jsx` is now roughly half its original size, and each part can be read and changed on its own. I tested a full payment on my machine with Paystack's test key before merging to production through a pull request, keeping the commit history visible.
 
-## Working with a live client
- 
-Customer-facing wording and screens are the client's decision.
- 
-I'm also adding protective changes that customers shouldn't notice in normal use. On a development branch, I have a guard that drops dishes deleted from the menu out of the cart and blocks any invalid total before payment. I also have validation for Nigerian phone numbers and a minimum delivery address length.
-
 ## Results
 
 - Live and used daily by a real restaurant
@@ -109,4 +103,4 @@ React, Vite, Firebase Firestore, Firebase Authentication, Paystack, Cloudinary, 
 
 ---
 
-*I'm Joy Agbo, a backend developer (Node.js, MongoDB, MySQL) building full-stack projects.*
+*I'm Joy Agbo, a backend developer (Node.js, MongoDB, MySQL)*
